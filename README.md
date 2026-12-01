@@ -4,6 +4,8 @@
 
 TTscreen permet de gérer à distance des écrans depuis une interface web : vous déposez vos images et vidéos, composez une playlist (texte, images, vidéos), la prévisualisez, la publiez, puis choisissez sur quels écrans la diffuser. Chaque écran joue sa playlist en boucle et se met à jour tout seul.
 
+###  Avis sur l'utilisation de l'IA : Une IA a été utilisé pour automatiser la création et la mise a jour du README ainsi que de la documentation, des relectures sont effectués. Le code est écrit lui en très grande majorité par un humain. Mistral de toute façon ne permet pas de génerer du code viable vue les capacités alloués
+
 ### Documentation complète : https://alexismarechalbrix.page.gd/ttscreen.html
 
 ## Sommaire
